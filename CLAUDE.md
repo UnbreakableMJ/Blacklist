@@ -20,7 +20,7 @@ format. Output is always `<Name>.txt`.
 | MJ Blacklist | `Blacklist.json` | `Blacklist.csv` | adblock: `\|\|domain^` |
 | Malicious | `Malicious.json` | `Malicious.csv` | adblock, with `RemoveComments` transformation |
 | StopPr0n | `StopPr0n.json` | `StopPr0n-NoFap.csv` | hosts: one bare domain per line |
-| TempExceptions | `TempExceptions.json` | `TempExceptions.csv` | allowlist: `@@\|\|domain^$important` |
+| TempExceptions | `TempExceptions.json` | `TempExceptions.csv` | allowlist: `@@\|\|domain^$important`, or scoped with `$domain=` |
 
 - **Never hand-edit the `.txt` files.** They are generated. Their header
   (Title, Description, Homepage, License) comes from the JSON config, and
@@ -44,9 +44,9 @@ planned Rust tool (Deflector) ships, the lists are maintained by hand:
 1. Add the domain to `Blacklist.csv` as `||example.com^`: host only, with no
    scheme, path or port.
 2. Keep the file sorted and free of duplicates:
-   `sort -u Blacklist.csv -o Blacklist.csv`. The order is the `en_US.UTF-8`
-   locale order, which ignores punctuation. It is **not** byte order, so
-   don't run this under `LC_ALL=C`.
+   `LC_ALL=en_US.UTF-8 sort -u Blacklist.csv -o Blacklist.csv`. The order is
+   the `en_US.UTF-8` locale order, which ignores punctuation. It is **not**
+   byte order, so always set the locale as shown.
 3. Regenerate only the list that changed:
    ```sh
    npx @adguard/hostlist-compiler@1.0.29 -c Blacklist.json -o Blacklist.txt
@@ -64,9 +64,9 @@ There is no test suite. Before committing, check the invariants of
 `Blacklist.csv`:
 
 ```sh
-sort -c Blacklist.csv                     # must be sorted (en_US.UTF-8 locale)
-sort -f Blacklist.csv | uniq -di          # must print nothing (no case-only duplicates)
-grep -v '^||[a-z0-9._-]*\^$' Blacklist.csv  # must print nothing (lower-case ||host^)
+LC_ALL=en_US.UTF-8 sort -c Blacklist.csv                  # must be sorted
+LC_ALL=en_US.UTF-8 sort -f Blacklist.csv | uniq -di        # must print nothing (no case-only duplicates)
+grep -Ev '^\|\|[a-z0-9._-]+\^$' Blacklist.csv             # must print nothing (lower-case ||host^)
 ```
 
 ## License
