@@ -3,7 +3,7 @@
 ! Description: Blocked sites that are missing from popular filters
 ! Homepage: https://s3cure.us
 ! License: GPLv2+
-! Last modified: 2025-03-07T13:39:39.876Z
+! Last modified: 2026-12-05T21:55:37.290Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.29
 !
@@ -33,7 +33,7 @@
 ||alxsite.com^
 ||amazing-dating.com^
 ||amh.hubxt.com^
-||Antivirusgaming.com^
+||antivirusgaming.com^
 ||areantaid.site^
 ||artisany.net^
 ||ashamedbirchpoorly.com^
@@ -53,7 +53,7 @@
 ||blpmovies.com^
 ||bom.so^
 ||bot-checker.com^
-||Buz2mobile.com^
+||buz2mobile.com^
 ||c3adb66.ixg.llc^
 ||camkiiis.com^
 ||cancvz.com^
@@ -79,7 +79,7 @@
 ||crypto-news-channel.com^
 ||ctrlaltdel99.com^
 ||cuntwars.com^
-||Customsearch.info^
+||customsearch.info^
 ||daisy-494205.joshbut.live^
 ||decorous.download^
 ||diagraphfinant.site^
@@ -106,7 +106,6 @@
 ||fwbntw.com^
 ||fykbh.atinterboa.space^
 ||g2afse.com^
-||G2afse.com^
 ||gab.ag^
 ||gamewear.xyz^
 ||gebadu.com^
@@ -213,14 +212,14 @@
 ||settsurisesentho.ga^
 ||sgarxllf4lrtsc.joso.gdn^
 ||s.id^
-||Smashhealth.com^
+||smashhealth.com^
 ||sobakapi2sa8la09.com^
 ||social-hookup.com^
 ||special-offers.online^
 ||spotscenered.info^
 ||srvtrck.com^
 ||stanforduniv.one^
-||Startd0wnload22x.com^
+||startd0wnload22x.com^
 ||stencef.com^
 ||stop-bot.com^
 ||stupiddope.com^
