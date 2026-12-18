@@ -1,6 +1,6 @@
-# CLAUDE.md
+# AGENTS.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+This file provides guidance to every AI coding agent, Claude Code included, when working with code in this repository. It is the only agent context file (Steelbore Standard §5.7); there is no `CLAUDE.md`.
 
 ## What this repository is
 
